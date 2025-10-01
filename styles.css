@@ -1,0 +1,166 @@
+/* Reset and base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+body {
+  font-family: "Times New Roman", serif;
+  background-color: #f5f5f5;
+  color: #333;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  position: relative;
+}
+
+/* Profile Header */
+.profile-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.profile-image {
+  width: 120px;
+  height: 120px;
+  background-color: #ccc;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: #666;
+  font-weight: normal;
+  overflow: hidden;
+}
+
+.profile-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.name {
+  font-family: "Inter", sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+  margin: 0;
+  color: #333;
+}
+
+/* Section Titles */
+.section-title {
+  font-family: "Inter", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+
+  color: #333;
+  text-align: left;
+}
+
+/* About Section */
+.about {
+  margin-bottom: 60px;
+}
+
+.content p {
+  margin-bottom: 20px;
+  font-size: 16px;
+  text-align: left;
+}
+
+.skills {
+  margin: 25px 0;
+}
+
+.skills p {
+  margin-bottom: 10px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* Projects Section */
+.projects {
+  margin-bottom: 40px;
+}
+
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.project {
+  display: flex;
+  flex-direction: column;
+}
+
+.project-title {
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.github-icon {
+  font-size: 14px;
+  font-weight: normal;
+  color: #666;
+}
+
+.project-media {
+  width: 100%;
+  height: 300px;
+  background-color: #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: #666;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.project-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 20px 15px;
+  }
+
+  .name {
+    font-size: 28px;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+
+  .project-title {
+    font-size: 18px;
+  }
+
+  .profile-image {
+    width: 100px;
+    height: 100px;
+  }
+}
